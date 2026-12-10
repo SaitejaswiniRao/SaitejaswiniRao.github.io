@@ -48,13 +48,6 @@
       </a>
 
       <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero">Home<br></a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Experiences</a></li>
-          <li><a href="#portfolio">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
@@ -87,10 +80,11 @@
             <div class="services-list">
               <a href="#About" class="active">About</a>
               <a href="#interests">Features</a>
+              <a href="#cad-model"> 3D CAD Model</a>
               <!-- <a href="#Design Model">Design Model</a> -->
               <a href="#Fabrication">Procedure</a>
               <!-- <a href="#Achievements">Achievements</a> -->
-              <a href="#Team">Team</a>
+              <!-- <a href="#Team">Team</a> -->
             </div>
 
             <!-- <h4>Enim qui eos rerum in delectus</h4>
@@ -109,23 +103,117 @@
 
   </main>
 
+
     <!-- About Section -->
     <section id="About" class="about section">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
         <h2>About</h2>
-      </div><!-- End Section Title -->
+      </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-          <div class="row gy-5">
+        <div class="row gy-5"  style="text-align: justify;">
 
-            <p> This project involves the design and implementation of a 3-DOF robotic manipulator integrated with a Digital Twin system. The robot is designed using Autodesk Fusion 360 and modelled in URDF for simulation and kinematic analysis in MATLAB Robotics Toolbox. An Arduino microcontroller controls the servo motors based on joint angle commands from MATLAB, enabling real-time synchronization between the physical robot and its virtual model. This integration allows robot motion visualization, simulation, and validation in a digital environment.
-            </p> 
+          <p>
+            The 3R Planar Manipulator is a 3-DOF robotic system integrated
+            with a MATLAB-based Digital Twin for real-time motion
+            visualization, simulation, and control. The mechanical
+            structure is designed using Autodesk Fusion 360 and modelled
+            in URDF for simulation and kinematic analysis. An Arduino
+            microcontroller interfaces with servo motors through serial
+            communication, enabling synchronization between the physical
+            manipulator and its virtual counterpart.
+          </p>
 
-          </div>
+          <p>
+            The system incorporates the following key capabilities:
+          </p>
+
+          <ul>
+
+            <li>
+              <strong style="color: #ff5722;">
+                MATLAB-Based GUI:
+              </strong>
+              Provides an interactive interface for entering joint
+              angles, controlling robot motion, and monitoring
+              system operations.
+            </li>
+
+            <li>
+              <strong style="color: #365cff;">
+                Forward & Inverse Kinematics:
+              </strong>
+              Computes joint configurations and end-effector positions
+              for accurate trajectory and position control.
+            </li>
+
+            <li>
+              <strong style="color: #00c853;">
+                Digital Twin Integration:
+              </strong>
+              Synchronizes the physical manipulator with its virtual
+              model for real-time visualization and motion validation.
+            </li>
+
+            <li>
+              <strong style="color: #ff9800;">
+                3D CAD Representation:
+              </strong>
+              Incorporates Fusion 360 mechanical design and URDF
+              modelling for accurate 3D representation and simulation.
+            </li>
+
+            <li>
+              <strong style="color: #9c27b0;">
+                Serial Communication:
+              </strong>
+              Establishes communication between MATLAB and Arduino
+              for transmitting joint commands.
+            </li>
+
+            <li>
+              <strong style="color: #00bcd4;">
+                Real-Time Arduino Control:
+              </strong>
+              Enables real-time execution of motion commands through
+              an Arduino microcontroller.
+            </li>
+
+            <li>
+              <strong style="color: #e91e63;">
+                Joint & End-Effector Control:
+              </strong>
+              Supports individual joint positioning as well as
+              end-effector positioning through kinematic calculations.
+            </li>
+
+            <li>
+              <strong style="color: #795548;">
+                Servo Motor Control:
+              </strong>
+              Drives the manipulator joints using servo motors based
+              on commands received from MATLAB.
+            </li>
+
+          </ul>
+
+          <p>
+            Together, these capabilities establish an integrated
+            robotic platform combining CAD design, kinematic analysis,
+            simulation, and real-time physical control through
+            Digital Twin technology.
+          </p>
+
         </div>
+
+      </div>
+
+    </section>
+    <!-- End About Section -->
+
 
     <!-- Interests Section -->
     <section id="interests" class="interests section">
@@ -141,7 +229,7 @@
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="100">
             <div class="features-item">
-              <i class="bi bi-eye" style="color: #ffbb2c;"></i>
+              <i class="bi bi-display" style="color: #ffbb2c;"></i>
               <h3><a href="" class="stretched-link">MATLAB based GUI</a></h3>
             </div>
           </div><!-- End Feature Item -->
@@ -155,42 +243,42 @@
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
             <div class="features-item">
-              <i class="bi bi-mortarboard" style="color: #e80368;"></i>
+              <i class="bi bi-diagram-3" style="color: #e80368;"></i>
               <h3><a href="" class="stretched-link">Digital Twin control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="400">
             <div class="features-item">
-              <i class="bi bi-nut" style="color: #e361ff;"></i>
+              <i class="bi bi-usb-symbol" style="color: #e361ff;"></i>
               <h3><a href="" class="stretched-link">Serial Communication</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="500">
             <div class="features-item">
-              <i class="bi bi-shuffle" style="color: #47aeff;"></i>
+              <i class="bi bi-sliders" style="color: #47aeff;"></i>
               <h3><a href="" class="stretched-link">Joint Control & End Effector Control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="600">
             <div class="features-item">
-              <i class="bi bi-star" style="color: #ffa76e;"></i>
+              <i class="bi bi-box" style="color: #ffa76e;"></i>
               <h3><a href="" class="stretched-link">3D CAD representaion</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="700">
             <div class="features-item">
-              <i class="bi bi-x-diamond" style="color: #11dbcf;"></i>
+              <i class="bi bi-cpu" style="color: #11dbcf;"></i>
               <h3><a href="" class="stretched-link">Real-TIme arudino Control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="800">
             <div class="features-item">
-              <i class="bi bi-camera-video" style="color: #4233ff;"></i>
+              <i class="bi bi-gear-wide-connected" style="color: #4233ff;"></i>
               <h3><a href="" class="stretched-link">Servo Drive control</a></h3>
             </div>
           </div><!-- End Feature Item -->
@@ -327,102 +415,6 @@
 
           </div>
         </div>
-
-    <!-- Team Section -->
-    <section id="Team" class="ateam section">
-
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>My Team</h2>
-      </div><!-- End Section Title -->
-
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": {
-                "delay": 5000
-              },
-              "slidesPerView": "auto",
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
-            }
-          </script>
-          <div class="swiper-wrapper">
-            
-            <style>
-              .testimonial-item {
-                display: flex;
-                align-items: center; /* Vertically center the content */
-                justify-content: space-between; /* Add space between image and content */
-              }
-            
-              .testimonial-img {
-                width: 150px; /* Set the width of the image */
-                border-radius: 75%; /* Make the image round */
-                margin-left: 20px; /* Add space between image and content */
-              }
-            
-              .testimonial-content {
-                flex: 1; /* Allow the content to take available space */
-                text-align: left;
-              }
-            
-              ul {
-                list-style: none;
-                padding: 0;
-              }
-            
-              ul li {
-                display: inline-block;
-                margin-right: 10px;
-              }
-            
-            </style>
-            
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Matha Surya Teja</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/martha-surya-teja-762880291" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/martha-surya-teja-762880291</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Bhargav Kammari</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/bhargav-kammari" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/bhargav-kammari/</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
-
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Gudepu Abhilash</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/gudepu-abhilash-54614a264" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/gudepu-abhilash-54614a264</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->            
-
-          </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-
-    </section><!-- /Testimonials Section -->
 
       
   <!-- Scroll Top -->

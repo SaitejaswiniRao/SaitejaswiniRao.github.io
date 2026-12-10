@@ -232,6 +232,66 @@
   });
 
 
+
+/*--------------------------------------------------------------
+# Projects Swiper Carousel
+--------------------------------------------------------------*/
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  const projectsSwiper = new Swiper(".projects-carousel .mySwiper", {
+
+    loop: true,
+
+    speed: 700,
+
+    autoplay: {
+      delay: 5000,
+      disableOnInteraction: false,
+      pauseOnMouseEnter: true
+    },
+
+    slidesPerView: 3,
+
+    spaceBetween: 25,
+
+    grabCursor: true,
+
+    watchOverflow: true,
+
+    navigation: {
+      nextEl: ".projects-carousel .projects-next",
+      prevEl: ".projects-carousel .projects-prev"
+    },
+
+    pagination: {
+      el: ".projects-carousel .projects-pagination",
+      clickable: true
+    },
+
+    breakpoints: {
+
+      0: {
+        slidesPerView: 1,
+        spaceBetween: 15
+      },
+
+      576: {
+        slidesPerView: 2,
+        spaceBetween: 20
+      },
+
+      992: {
+        slidesPerView: 3,
+        spaceBetween: 25
+      }
+
+    }
+
+  });
+
+});
+
   
 
   /**

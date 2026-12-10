@@ -48,13 +48,6 @@
       </a>
 
       <nav id="navmenu" class="navmenu">
-        <ul>
-          <li><a href="#hero">Home<br></a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#services">Experiences</a></li>
-          <li><a href="#portfolio">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
@@ -88,8 +81,9 @@
               <a href="#About" class="active">About</a>
               <a href="#interests">Features</a>
               <!-- <a href="#Design Model">Design Model</a> -->
+              <a href="#cad-model"> 3D CAD Model</a>
               <a href="#Fabrication">Procedure</a>
-              <a href="#Achievements">Achievements</a>
+              <!-- <a href="#Achievements">Achievements</a> -->
               <a href="#Team">Team</a>
             </div>
 
@@ -98,7 +92,7 @@
           </div>
 
           <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
-            <img src="assets/img/Vishishtah.jpg" alt="" class="img-fluid services-img">
+            <img src="assets/img/Teleoperation.jpg" alt="" class="img-fluid services-img">
           </div>
 
         </div>
@@ -119,12 +113,36 @@
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
 
-          <div class="row gy-5">
+            <p class="about-description">
+              Teleoperation Controllers were developed to enable humans to operate robotic systems safely and precisely from a remote location, particularly in environments that are hazardous, inaccessible, or demand human intuition and decision-making. These controllers enhance task accuracy while minimizing risk to human operators.
+              Teleoperation control strategies can be categorized as follows:
+            </p>
 
-            <p>
-              Teleoperation Controllers were developed to enable humans to operate robotic systems safely and precisely from a remote location, particularly in environments that are hazardous, inaccessible, or demand human intuition and decision-making.</p>
+            <ul class="about-list">
 
-          </div>
+              <li>
+                <strong class="unilateral">
+                  Unilateral Control:
+                </strong>
+                Unilateral control involves one-way communication from the master (human interface) to the follower (robot). In this mode, the operator sends commands to the robot without receiving force or tactile feedback. It is commonly used in applications where environmental interaction forces are minimal or feedback is not critical.
+              </li>
+
+              <li>
+                <strong class="bilateral">
+                  Bilateral Control:
+                </strong>
+                Bilateral control enables two-way communication between the master and follower devices. Along with motion commands from the operator, force or sensory feedback is transmitted back to the user, allowing for more precise manipulation and improved perception of the remote environment. This approach is widely used in tasks requiring high accuracy and delicate handling.
+              </li>
+
+              <li>
+                <strong class="virtual-wall">
+                  Virtual Wall Control:
+                </strong>
+                Virtual wall control introduces a software-based safety mechanism that restricts the robot’s movement within predefined boundaries. When the robot approaches these virtual constraints, resistive forces or motion limits are applied to prevent collisions or unsafe operations, thereby enhancing system safety and operational reliability.
+              </li>
+
+            </ul>
+
         </div>
 
     <!-- Interests Section -->
@@ -142,56 +160,56 @@
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="100">
             <div class="features-item">
               <i class="bi bi-eye" style="color: #ffbb2c;"></i>
-              <h3><a href="" class="stretched-link">Text to Voice Converter</a></h3>
+              <h3><a href="" class="stretched-link">Remote Robot Operation</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="200">
             <div class="features-item">
-              <i class="bi bi-infinity" style="color: #5578ff;"></i>
-              <h3><a href="" class="stretched-link">Robot Operating System</a></h3>
+              <i class="bi bi-arrow-right" style="color: #5578ff;"></i>
+              <h3><a href="" class="stretched-link">Unilateral Control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="300">
             <div class="features-item">
-              <i class="bi bi-mortarboard" style="color: #e80368;"></i>
-              <h3><a href="" class="stretched-link">IoT Based Communication</a></h3>
+              <i class="bi bi-arrow-left-right" style="color: #e80368;"></i>
+              <h3><a href="" class="stretched-link">Bilateral Control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="400">
             <div class="features-item">
-              <i class="bi bi-nut" style="color: #e361ff;"></i>
-              <h3><a href="" class="stretched-link">LCD Message Display</a></h3>
+              <i class="bi bi-bounding-box" style="color: #e361ff;"></i>
+              <h3><a href="" class="stretched-link">Virtual Wall Control</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="500">
             <div class="features-item">
-              <i class="bi bi-shuffle" style="color: #47aeff;"></i>
-              <h3><a href="" class="stretched-link">4 x 4 Keyboard Matrix Input</a></h3>
+              <i class="bi bi-hand-index-thumb" style="color: #47aeff;"></i>
+              <h3><a href="" class="stretched-link">Force Feedback</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="600">
             <div class="features-item">
-              <i class="bi bi-star" style="color: #ffa76e;"></i>
-              <h3><a href="" class="stretched-link">Barcode Scanner </a></h3>
+              <i class="bi bi-shield-check" style="color: #ffa76e;"></i>
+              <h3><a href="" class="stretched-link">Collision Prevention</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="700">
             <div class="features-item">
-              <i class="bi bi-x-diamond" style="color: #11dbcf;"></i>
-              <h3><a href="" class="stretched-link">Prosthetic Arm</a></h3>
+              <i class="bi bi-crosshair" style="color: #11dbcf;"></i>
+              <h3><a href="" class="stretched-link">Precision Manipulation</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
           <div class="col-lg-3 col-md-4" data-aos="fade-up" data-aos-delay="800">
             <div class="features-item">
               <i class="bi bi-camera-video" style="color: #4233ff;"></i>
-              <h3><a href="" class="stretched-link">Cost - effective</a></h3>
+              <h3><a href="" class="stretched-link">Operator Safety</a></h3>
             </div>
           </div><!-- End Feature Item -->
 
@@ -261,24 +279,24 @@
             <!-- Photo 1 -->
             <div class="col-lg-4 col-md-6">
                <div class="image-box">
-                  <img src="assets/img/Projects/Vishishtah 01.png" class="img-fluid" alt="Fabrication Process Step 1">
-                  <p class="text-center">2D Front View</p>
+                  <img src="assets/img/Projects/Teleoperation 1.png" class="img-fluid" alt="Fabrication Process Step 1" style="width: 170%; height: 310px; object-fit: contain;">
+                  <p class="text-center">Slicing the Parts</p>
               </div>
             </div>
 
             <!-- Photo 2 -->
             <div class="col-lg-4 col-md-6">
                 <div class="image-box">
-                  <img src="assets/img/Projects/Vishishtah 02.png" class="img-fluid" alt="Fabrication Process Step 2">
-                  <p class="text-center">2D Side View</p>
+                  <img src="assets/img/Projects/Teleoperation 2.2.jpeg" class="img-fluid" alt="Fabrication Process Step 2" style="width: 170%; height: 310px; object-fit: contain;">
+                  <p class="text-center">SLA Printing</p>
                 </div>
             </div>
 
             <!-- Photo 3 -->
             <div class="col-lg-4 col-md-6">
               <div class="image-box">
-                <img src="assets/img/Projects/Vishishtah 03.png" class="img-fluid" alt="Fabrication Process Step 3">
-                <p class="text-center">3D View</p>
+                <img src="assets/img/Projects/Teleoperation 3.jpg" class="img-fluid" alt="Fabrication Process Step 3" style="width: 170%; height: 310px; object-fit: contain;">
+                <p class="text-center">Circuit Diagram</p>
               </div>
             </div>
 
@@ -290,19 +308,19 @@
 
         
     <!-- Achievements Section -->
-    <section id="Achievements" class="achievements section">
+    <!-- <section id="Achievements" class="achievements section"> -->
 
       <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
+      <!-- <div class="container section-title" data-aos="fade-up">
         <h2>Achievements</h2>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <!-- <div class="container" data-aos="fade-up" data-aos-delay="100">
 
           <div class="row gy-5"> 
 
             <!-- Achievement List -->
-            <ul class="list-group">
+            <!-- <ul class="list-group">
               <li class="list-group-item"><i class="bi bi-play-fill"></i> Received "Student SEED Grant" of Rs. 1.9 Lakh by Vignan's University</li>
             </ul>
             
@@ -310,111 +328,185 @@
           </div>
         </div>
 
-    <!-- Team Section -->
-    <section id="Team" class="ateam section">
+    
+<!-- Team Section -->
+<section id="Team" class="ateam section">
 
-      <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
-        <h2>My Team</h2>
-      </div><!-- End Section Title -->
+  <!-- Section Title -->
+  <div class="container section-title" data-aos="fade-up">
+    <h2>TEAM</h2>
+  </div>
+  <!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+  <div class="container-fluid team-container" data-aos="fade-up" data-aos-delay="100">
 
-        <div class="swiper init-swiper">
-          <script type="application/json" class="swiper-config">
-            {
-              "loop": true,
-              "speed": 600,
-              "autoplay": {
-                "delay": 5000
-              },
-              "slidesPerView": "auto",
-              "pagination": {
-                "el": ".swiper-pagination",
-                "type": "bullets",
-                "clickable": true
-              }
+    <div class="swiper init-swiper">
+
+      <script type="application/json" class="swiper-config">
+        {
+          "loop": true,
+          "speed": 600,
+          "autoplay": {
+            "delay": 5000,
+            "disableOnInteraction": false
+          },
+          "slidesPerView": 4,
+          "spaceBetween": 30,
+          "pagination": {
+            "el": ".swiper-pagination",
+            "type": "bullets",
+            "clickable": true
+          },
+          "breakpoints": {
+            "0": {
+              "slidesPerView": 1,
+              "spaceBetween": 20
+            },
+            "768": {
+              "slidesPerView": 2,
+              "spaceBetween": 25
+            },
+            "1200": {
+              "slidesPerView": 4,
+              "spaceBetween": 30
             }
-          </script>
-          <div class="swiper-wrapper">
-            
-            <style>
-              .testimonial-item {
-                display: flex;
-                align-items: center; /* Vertically center the content */
-                justify-content: space-between; /* Add space between image and content */
-              }
-            
-              .testimonial-img {
-                width: 150px; /* Set the width of the image */
-                border-radius: 75%; /* Make the image round */
-                margin-left: 20px; /* Add space between image and content */
-              }
-            
-              .testimonial-content {
-                flex: 1; /* Allow the content to take available space */
-                text-align: left;
-              }
-            
-              ul {
-                list-style: none;
-                padding: 0;
-              }
-            
-              ul li {
-                display: inline-block;
-                margin-right: 10px;
-              }
-            
-            </style>
-            
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Matha Surya Teja</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/martha-surya-teja-762880291" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/martha-surya-teja-762880291</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
+          }
+        }
+      </script>
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Bhargav Kammari</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/bhargav-kammari" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/bhargav-kammari/</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
+      <div class="swiper-wrapper">
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Gudepu Abhilash</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/gudepu-abhilash-54614a264" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/gudepu-abhilash-54614a264</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
+        <!-- Team Member 1 -->
+        <div class="swiper-slide">
+          <div class="team-member">
 
-            <div class="swiper-slide">
-              <div class="testimonial-item">
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Somasi Bhargavi</h3>
-                <p>
-                  <li><a href="https://www.linkedin.com/in/somasi-bhargavi-594884287" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a></li> <span>https://www.linkedin.com/in/somasi-bhargavi-594884287</span>
-                </p>
-              </div>
-            </div><!-- End testimonial item -->
+            <img src="assets/img/testimonials/testimonials-11.jpeg"
+                 class="team-img"
+                 alt="Manisha Pargadu">
+
+            <div class="team-info">
+              <h3>MANISHA PARGADU</h3>
+              <a href="https://www.linkedin.com/in/manisha-pargadu-82336225b/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
 
           </div>
-          <div class="swiper-pagination"></div>
+        </div>
+
+        <!-- Team Member 2 -->
+        <div class="swiper-slide">
+          <div class="team-member">
+
+            <img src="assets/img/testimonials/testimonials-1.jpg"
+                 class="team-img"
+                 alt="Matha Surya Teja">
+
+            <div class="team-info">
+              <h3>MATHA SURYA TEJA</h3>
+              <a href="https://www.linkedin.com/in/martha-surya-teja-762880291"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Team Member 3 -->
+        <div class="swiper-slide">
+          <div class="team-member">
+
+            <img src="assets/img/testimonials/testimonials-12.jpeg"
+                 class="team-img"
+                 alt="Hemanth Maganti">
+
+            <div class="team-info">
+              <h3>HEMANTH MAGANTI</h3>
+              <a href="https://www.linkedin.com/in/hemanthmaganti25/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Team Member 4 -->
+        <div class="swiper-slide">
+          <div class="team-member">
+
+            <img src="assets/img/testimonials/testimonials-13.png"
+                 class="team-img"
+                 alt="Siddharth Shrivastava">
+
+            <div class="team-info">
+              <h3>SIDDHARTH SHRIVASTAVA</h3>
+              <a href="https://www.linkedin.com/in/siddharthnshrivastava/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Team Member 5 -->
+        <div class="swiper-slide">
+          <div class="team-member">
+
+            <img src="assets/img/testimonials/testimonials-14.jpeg"
+                 class="team-img"
+                 alt="R Hemanth Kumar">
+
+            <div class="team-info">
+              <h3>R HEMANTH KUMAR</h3>
+              <a href="https://www.linkedin.com/in/r-hemanth-kumar/"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Team Member 6 -->
+        <div class="swiper-slide">
+          <div class="team-member">
+
+            <img src="assets/img/testimonials/testimonials-3.jpg"
+                 class="team-img"
+                 alt="Gudepu Abhilash">
+
+            <div class="team-info">
+              <h3>GUDEPU ABHILASH</h3>
+              <a href="https://www.linkedin.com/in/gudepu-abhilash-54614a264"
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="bi bi-linkedin"></i>
+              </a>
+            </div>
+
+          </div>
         </div>
 
       </div>
 
-    </section><!-- /Testimonials Section -->
+      <!-- Pagination -->
+      <div class="swiper-pagination"></div>
+
+    </div>
+
+  </div>
+
+</section>
+<!-- End Team Section -->
 
       
   <!-- Scroll Top -->
