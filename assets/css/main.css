@@ -626,7 +626,7 @@ section,
 
 .hero:before {
   content: "";
-  background: color-mix(in srgb, var(--background-color), transparent 30%);
+  background: color-mix(in srgb, var(--background-color), transparent 50%);
   position: absolute;
   inset: 0;
   z-index: 2;
@@ -635,6 +635,7 @@ section,
 .hero .container {
   position: relative;
   z-index: 3;
+  top: 110px;
 }
 
 .hero h2 {
@@ -655,7 +656,7 @@ section,
 
 @media (max-width: 768px) {
   .hero h2 {
-    font-size: 32px;
+    font-size: 30px;
   }
 
   .hero p {
@@ -742,8 +743,8 @@ section,
 .view-btn {
   display: inline-block;
   padding: 10px 20px;
-  background-color: #b8a07e;
-  color: white;
+  background-color: #ddccb4;
+  color: rgb(77, 76, 76);
   text-decoration: none;
   font-size: 16px;
   border-radius: 5px;
